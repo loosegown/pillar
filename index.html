@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ION Egypt - Strategic Offshoring Destination</title>
+  <meta name="description" content="Egypt delivers the optimal blend of deep tech talent, significant cost advantage, and a stable, pro-business government. Build your global capability center with confidence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0E4D92', /* deep tech blue */
+            accent: '#E7B10A',  /* warm gold */
+            ink: '#0B132B',
+            muted: '#6B7280',
+            sky: '#F7FAFC'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            glow: '0 10px 30px rgba(14,77,146,0.25)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .container-narrow { max-width: 1100px; }
+    .gradient-hero { background: radial-gradient(1200px 600px at 80% -100px, rgba(231,177,10,0.25), transparent), linear-gradient(180deg, #0B132B 0%, #0E4D92 60%, #0B132B 100%); }
+    .shine { position: relative; overflow: hidden; }
+    .shine::after { content: ""; position: absolute; top: 0; left: -150%; width: 50%; height: 100%; transform: skewX(-20deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent); animation: shine 5s infinite; }
+    @keyframes shine { 0% { left: -150%; } 60% { left: 130%; } 100% { left: 130%; } }
+    .stat-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .stat-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+    .events-ribbon {
+      background: linear-gradient(90deg, #0E4D92 0%, #E7B10A 50%, #0E4D92 100%);
+      background-size: 200% auto;
+      animation: gradientShift 8s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% center; }
+      50% { background-position: 100% center; }
+      100% { background-position: 0% center; }
+    }
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 1.5rem;
+    }
+  </style>
+</head>
+<body class="font-sans text-ink bg-white">
+  <!-- Events Ribbon -->
+  <div class="events-ribbon py-2 text-white text-sm font-medium">
+    <div class="container-narrow mx-auto px-4">
+      <div class="flex items-center justify-center space-x-8 overflow-hidden">
+        <span class="whitespace-nowrap">Upcoming Events:</span>
+        <div class="flex space-x-8 animate-marquee whitespace-nowrap">
+          <span>AI Everything (Sep 9)</span>
+          <span>ITIDA Employment Fair - Beni Suef (Sep 17)</span>
+          <span>DevOpsDays Cairo (Sep 27)</span>
+          <span>Techne Summit (Sep 29-30)</span>
+          <span>GSA Offshoring Award (Oct)</span>
+          <span>Gitex Global 2025, Dubai (Oct 13-17)</span>
+          <span>ITIDA Employment Fair - Giza (Oct 29)</span>
+          <span>MoUs Ceremony (Nov 9-11)</span>
+          <span>Web Summit 2025, Lisbon (Nov 10-13)</span>
+          <span>Cairo ICT 2025 (Nov 16-19)</span>
+          <span>Call & Contact Center Expo (Nov 19-20)</span>
+          <span>SSON MENA 2025 (Dec 8-11)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/80 border-b border-black/5">
+    <div class="mx-auto container-narrow px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="inline-block h-8 w-8 rounded bg-primary"></span>
+        <span class="font-extrabold tracking-tight text-primary">ION Egypt</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#why" class="hover:text-primary font-medium">Why Egypt</a>
+        <a href="#itida" class="hover:text-primary font-medium">ITIDA's Role</a>
+        <a href="#training" class="hover:text-primary font-medium">Train to Hire</a>
+        <a href="#testimonials" class="hover:text-primary font-medium">Testimonials</a>
+        <a href="#video" class="hover:text-primary font-medium">Leaders Speak</a>
+      </nav>
+      <a href="#lead" class="px-4 py-2 rounded bg-primary text-white text-sm font-semibold hover:opacity-90 transition">Request Investor Guide</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="gradient-hero text-white pt-28">
+    <div class="mx-auto container-narrow px-4 pb-20">
+      <div class="grid md:grid-cols-2 items-center gap-10">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-black leading-tight">
+            Scale with Certainty. <span class="text-accent">Innovate from Egypt.</span>
+          </h1>
+          <p class="mt-4 text-lg text-white/90">
+            Egypt delivers the optimal blend of deep tech talent, significant cost advantage, and a stable, pro-business government. Build your global capability center with confidence.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#video" class="px-5 py-3 rounded bg-accent text-ink font-semibold hover:opacity-95 shine">See the Proof</a>
+            <a href="#lead" class="px-5 py-3 rounded border border-white/30 font-semibold hover:bg-white/10 transition">Calculate Your ROI</a>
+          </div>
+          <div class="mt-10 grid grid-cols-3 gap-6 text-center">
+            <div>
+              <div class="text-3xl font-extrabold">70%</div>
+              <div class="text-sm text-white/80">Cost Efficiency</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold">55K+</div>
+              <div class="text-sm text-white/80">Tech Grads Annually</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold">#1</div>
+              <div class="text-sm text-white/80">In Africa</div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-video rounded-xl overflow-hidden shadow-glow ring-1 ring-white/10 bg-black/20">
+            <video autoplay muted loop playsinline class="w-full h-full object-cover">
+              <source src="ERnD.mp4" type="video/mp4">
+            </video>
+          </div>
+          <p class="text-sm text-white/70 mt-3">Egypt's tech parks & innovation hubs drive global digital transformation</p>
+        </div>
+      </div>
+
+      <!-- Logo strip -->
+      <div class="mt-14 py-6 rounded-xl border border-white/10 bg-white/5">
+        <p class="text-center text-sm uppercase tracking-widest text-white/60">The strategic choice for global leaders</p>
+        <div class="logo-grid mt-4 items-center opacity-90">
+          <div href="Microsoft_logo_(2012).svg" class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Microsoft</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">IBM</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Amazon</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Deloitte</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Capgemini</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Vodafone</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Valeo</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Siemens</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Orange</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Cisco</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">Ericsson</div>
+          <div class="text-center text-white/90 font-semibold p-2 bg-white/5 rounded">PepsiCo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY EGYPT -->
+  <section id="why" class="py-20 bg-sky">
+    <div class="mx-auto container-narrow px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-black">The ROI is Clear</h2>
+        <p class="mt-3 text-lg text-muted">A predictable operating environment designed for growth and efficiency.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Strategic Talent & Unmatched Value -->
+        <div class="p-6 rounded-xl bg-white shadow-sm ring-1 ring-black/5 stat-card">
+          <div class="text-primary font-bold text-sm uppercase">Strategic Talent & Unmatched Value</div>
+          <p class="mt-2 text-sm text-muted">Access a deep pipeline of 55,000+ annual ICT grads (CS, AI, Engineering) at highly competitive rates, delivering up to 70% savings on key tech roles.</p>
+          <ul class="mt-4 text-sm list-disc list-inside text-muted">
+            <li>107M population; 60% under 30</li>
+            <li>Ranked Top 20 Globally for Affordable Talent</li>
+          </ul>
+          <a href="#" class="mt-4 inline-block text-primary font-semibold text-sm hover:underline">Read our talent insights article →</a>
+        </div>
+        <!-- Pro-Business Ecosystem & Mature Industry -->
+        <div class="p-6 rounded-xl bg-white shadow-sm ring-1 ring-black/5 stat-card">
+          <div class="text-primary font-bold text-sm uppercase">Pro-Business Ecosystem & Mature Industry</div>
+          <p class="mt-2 text-sm text-muted">Benefit from direct government support, streamlined setup, and a mature industry landscape with 74 recent MoUs creating 60,000+ jobs for global players.</p>
+          <ul class="mt-4 text-sm list-disc list-inside text-muted">
+            <li>Dedicated investor support & fast-track licensing</li>
+            <li>Proven scale with Valeo, Siemens, Amazon, Capgemini</li>
+          </ul>
+          <a href="#lead" class="mt-4 inline-block text-primary font-semibold text-sm hover:underline">Download industry report (after form fill) →</a>
+        </div>
+        <!-- Global Connectivity & Infrastructure -->
+        <div class="p-6 rounded-xl bg-white shadow-sm ring-1 ring-black/5 stat-card">
+          <div class="text-primary font-bold text-sm uppercase">Global Connectivity & Infrastructure</div>
+          <p class="mt-2 text-sm text-muted">Operate seamlessly from the crossroads of EMEA. Leverage a robust digital infrastructure with high-speed broadband and internet backbone links to 60+ countries.</p>
+          <ul class="mt-4 text-sm list-disc list-inside text-muted">
+            <li>EET timezone enables "follow-the-sun" operations</li>
+            <li>#1 in Africa for Fixed Broadband (OOKLA)</li>
+          </ul>
+          <a href="#" class="mt-4 inline-block text-primary font-semibold text-sm hover:underline">Explore Egypt's resilience story →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ITIDA'S ROLE -->
+  <section id="itida" class="py-20">
+    <div class="mx-auto container-narrow px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-black">ITIDA's Strategic Role</h2>
+        <p class="mt-3 text-lg text-muted">Driving Egypt's digital transformation and positioning the country as a global tech hub.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 gap-8">
+        <div>
+          <p class="text-muted">Established in 2004 by Law 15 with 50% private ICT companies' representation on its board, ITIDA plays an essential role in the Egyptian IT sector development.</p>
+          <p class="mt-4 text-muted">"Identifying the needs of the IT industry and addressing them with well-designed programs to promote local and international trade, and to act as a strategic advisor to local and international companies."</p>
+        </div>
+        <div class="bg-sky p-6 rounded-xl">
+          <h3 class="font-bold text-primary">ITIDA Strategic Pillars:</h3>
+          <ul class="mt-3 space-y-2 text-sm text-muted">
+            <li>• Egyptian Companies Development</li>
+            <li>• Capacity Building</li>
+            <li>• Innovation and Entrepreneurship support</li>
+            <li>• Business Ecosystem Development</li>
+            <li>• Positioning & Investment Support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAIN TO HIRE -->
+  <section id="training" class="py-20 bg-sky">
+    <div class="mx-auto container-narrow px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-black">Train to Hire Program</h2>
+        <p class="mt-3 text-lg text-muted">Bridging the gap between industry needs and talent capabilities.</p>
+      </div>
+
+      <div class="mt-10 bg-white p-6 rounded-xl shadow-sm">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="font-bold text-primary">How It Works</h3>
+            <p class="mt-2 text-sm text-muted">ITIDA co-funds training programs with MNCs, local companies, and training providers for company-specific technologies, language, and soft skills.</p>
+            <p class="mt-3 text-sm text-muted">The co-funding percentage is rated based on the employment percentage, ensuring alignment with actual hiring outcomes.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-primary">Benefits for Companies</h3>
+            <ul class="mt-2 text-sm text-muted space-y-2">
+              <li>• Reduced recruitment and training costs</li>
+              <li>• Access to talent trained to your specific requirements</li>
+              <li>• Faster onboarding and productivity</li>
+              <li>• Stronger talent pipeline for future growth</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="py-20">
+    <div class="mx-auto container-narrow px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-black">Global Confidence in Egypt</h2>
+        <p class="mt-3 text-lg text-muted">Leading organizations trust Egypt with their strategic operations.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-black/5">
+          <div class="flex items-start">
+            <div class="flex-1">
+              <h3 class="font-bold">VOIS (Vodafone Intelligent Solutions)</h3>
+              <p class="mt-2 text-sm text-muted">"We host here Vodafone's worldwide center of excellence on technology. So many activities where you can see that it's really the technical hub is happening in Egypt."</p>
+              <p class="mt-3 text-xs text-primary font-semibold">— Alexandre Froment-Curtil, Former CEO, Vodafone Egypt</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-black/5">
+          <div class="flex items-start">
+            <div class="flex-1">
+              <h3 class="font-bold">Orange Business Services</h3>
+              <p class="mt-2 text-sm text-muted">"Egypt is an attractive location for its stable and secure infrastructure; large educated and high quality engineer and IT labor pool; and availability of many language skills."</p>
+              <p class="mt-3 text-xs text-primary font-semibold">— Frances Woodworth, former Head of Egypt Service Implementation</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-black/5">
+          <div class="flex items-start">
+            <div class="flex-1">
+              <h3 class="font-bold">Concentrix Global</h3>
+              <p class="mt-2 text-sm text-muted">"Expanding our operations here is a strategic move that reflects our confidence in Egypt as a rising global business hub. This expansion, which includes an investment of one billion dollars over the next four years, also underscores our commitment to developing local talent..."</p>
+              <p class="mt-3 text-xs text-primary font-semibold">— Chris Caldwell, President & CEO of Concentrix Global</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-black/5">
+          <div class="flex items-start">
+            <div class="flex-1">
+              <h3 class="font-bold">Global Recognition</h3>
+              <p class="mt-2 text-sm text-muted">Egypt has been officially shortlisted as a finalist for the "Outsourcing Delivery Destination of the Year" at the 2025 GSA- Global Sourcing Association UK Awards.</p>
+              <p class="mt-3 text-xs text-primary font-semibold">— GSA Awards 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO + QUOTES -->
+  <section id="video" class="py-20 bg-sky">
+    <div class="mx-auto container-narrow px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-black">Leaders Speak</h2>
+        <p class="mt-3 text-lg text-muted">Hear from executives shaping the region's digital future.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-2 gap-8 items-start">
+        <div class="aspect-video rounded-xl overflow-hidden shadow-glow ring-1 ring-black/5 bg-black">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/example"
+                  title="Egypt ITS Leaders" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="space-y-4">
+          <figure class="p-5 rounded-xl bg-white border border-black/10">
+            <blockquote class="text-sm text-muted">"Egypt is a leader in digital transformation. The talent pool and government support make it an ideal innovation hub."</blockquote>
+            <figcaption class="mt-2 text-sm font-medium">Microsoft — Mirna Aref</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-white border border-black/10">
+            <blockquote class="text-sm text-muted">"We service clients across the globe from Egypt. The talent's technical capability and language skills are exceptional."</blockquote>
+            <figcaption class="mt-2 text-sm font-medium">IBM — Marwa Abbas</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-white border border-black/10">
+            <blockquote class="text-sm text-muted">"Egypt is becoming a digital powerhouse for the region — with global impact. Our expansion here has exceeded all expectations."</blockquote>
+            <figcaption class="mt-2 text-sm font-medium">Amazon — Omar Elsahy</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-white border border-black/10">
+            <blockquote class="text-sm text-muted">"The technical talent in Egypt is phenomenal. We've been able to scale our R&D capabilities faster than anywhere else."</blockquote>
+            <figcaption class="mt-2 text-sm font-medium">Deloitte — Hani Girgis</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / LEAD FORM -->
+  <section id="lead" class="py-20">
+    <div class="mx-auto container-narrow px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-black">Build Your Business Case</h2>
+          <p class="mt-3 text-lg text-muted">Download our detailed Investment Blueprint with market data, cost benchmarks, and regulatory guides.</p>
+          <ul class="mt-5 space-y-2 text-sm text-muted">
+            <li>• Customized ROI analysis for your operation</li>
+            <li>• Direct access to our investment facilitation team</li>
+            <li>• Curated introductions to legal and recruitment partners</li>
+            <li>• Site selection and tech park tours</li>
+          </ul>
+        </div>
+        <form id="leadForm" class="p-6 rounded-xl bg-sky border border-black/10">
+          <div class="grid gap-4">
+            <input required name="name" placeholder="Full name*" class="px-4 py-3 rounded border border-black/10 focus:outline-none focus:ring-2 focus:ring-primary" />
+            <input required type="email" name="email" placeholder="Work email*" class="px-4 py-3 rounded border border-black/10 focus:outline-none focus:ring-2 focus:ring-primary" />
+            <input name="org" placeholder="Organization" class="px-4 py-3 rounded border border-black/10 focus:outline-none focus:ring-2 focus:ring-primary" />
+            <select name="interest" class="px-4 py-3 rounded border border-black/10 focus:outline-none focus:ring-2 focus:ring-primary">
+              <option>Area of Interest</option>
+              <option>Software & Product Engineering</option>
+              <option>AI, Data & Analytics</option>
+              <option>Cloud & Cybersecurity</option>
+              <option>Business Process Services</option>
+              <option>R&D / Embedded Systems</option>
+            </select>
+            <textarea name="msg" rows="4" placeholder="Tell us about your plans…" class="px-4 py-3 rounded border border-black/10 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+            <button type="submit" class="px-5 py-3 rounded bg-primary text-white font-semibold hover:opacity-90 transition">Request Investor Guide</button>
+            <p id="status" class="text-sm text-muted"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 border-t border-black/5 bg-white">
+    <div class="mx-auto container-narrow px-4 text-sm text-muted">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <p>© <span id="year"></span> ION Egypt. Powered by ITIDA & partners.</p>
+        <div class="flex items-center gap-4">
+          <a href="#why" class="hover:text-primary">Why Egypt</a>
+          <a href="#lead" class="hover:text-primary">Contact</a>
+        </div>
+      </div>
+      <p class="mt-4 text-xs">Disclaimer: The information contained on this website is for general informational purposes only. While we strive to keep the information up to date and correct, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the website or the information contained for any purpose. Benchmarks and recognitions are based on cited reports and partner statements.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Form submission
+    document.getElementById('leadForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const statusEl = document.getElementById('status');
+      
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Processing...';
+      statusEl.textContent = 'Submitting your request...';
+      
+      // Simulate form submission
+      setTimeout(function() {
+        statusEl.innerHTML = 'Thank you for your interest! We will contact you shortly. <br>If you need immediate assistance, email us at <a href="mailto:invest@itida.gov.eg" class="text-primary">invest@itida.gov.eg</a>';
+        submitBtn.textContent = 'Submitted';
+      }, 1500);
+    });
+
+    // Simple marquee effect for events ribbon
+    document.addEventListener('DOMContentLoaded', function() {
+      const marquee = document.querySelector('.animate-marquee');
+      if (marquee) {
+        // Duplicate content for seamless loop
+        marquee.innerHTML += marquee.innerHTML;
+      }
+    });
+  </script>
+</body>
+</html>
